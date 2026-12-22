@@ -1,0 +1,19 @@
+# Save in the organization's PUBLIC .github repo as .github/ISSUE_TEMPLATE/story.yml
+# Change YOUR-ORG and 9 to your organization and the Sprint Planning project number.
+name: Story
+description: Work for a sprint. Added to Sprint Planning automatically.
+projects: ["tanay-project-planning/2"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What needs to be done?
+  - type: textarea
+    id: done
+    attributes:
+      label: How will we know it is finished?
+  - type: markdown
+    attributes:
+      value: >-
+        If this belongs to an epic, set its Epic tag and add it to
+        Product Roadmap in the sidebar.
